@@ -1,0 +1,35 @@
+.student-theme {
+  color-scheme: dark;
+}
+
+.student-theme .glassmorphism {
+  background: rgba(13, 17, 23, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(88, 166, 255, 0.18);
+  box-shadow: 0 8px 32px 0 rgba(0, 255, 204, 0.1);
+}
+
+.student-theme .neon-border {
+  position: relative;
+  overflow: hidden;
+}
+
+.student-theme .neon-border::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: 0.5rem;
+  background: linear-gradient(to bottom right, #58a6ff, #00ffcc);
+  opacity: 0.7;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.student-theme .glow-text {
+  text-shadow: 0 0 10px rgba(88, 166, 255, 0.8), 0 0 20px rgba(0, 255, 204, 0.4);
+}
+
